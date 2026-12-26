@@ -175,6 +175,10 @@ The dotnote.cloud marketing and install site is maintained in the private **dotn
 
 Local D1 migrations are applied automatically by the dev scripts. Local data stays in Wrangler's local storage and never touches your production bucket.
 
+## Windows desktop
+
+A Windows build lives in [`desktop/`](./desktop/README.md). It is a native window around a Dotnote deployment you already have: enter that URL once, and the app keeps running in the tray when the window is closed. Build the installer on Windows with `pnpm --dir desktop install` and `pnpm --dir desktop build`. There is no Mac desktop in this repository.
+
 ## Repository layout
 
 | Path | What it is |
@@ -182,6 +186,7 @@ Local D1 migrations are applied automatically by the dev scripts. Local data sta
 | `app/` | The Dotnote web app and its Cloudflare Worker API |
 | `installer/` | The guided-install worker (Cloudflare OAuth → deploy into a user's account) |
 | `scripts/pack-release.mjs` | Builds the release the installer deploys and running Dotnotes update to |
+| `desktop/` | Windows desktop shell (Tauri). Opens a Dotnote deployment URL in its own window. |
 | `docs/` | User and license documentation |
 
 Architecture notes for contributors are in [docs/local-first.md](./docs/local-first.md).

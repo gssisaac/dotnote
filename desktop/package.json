@@ -1,0 +1,17 @@
+{
+  "name": "dotnote-desktop",
+  "version": "0.2.10",
+  "private": true,
+  "description": "Dotnote Windows desktop shell (Tauri v2)",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "packageManager": "pnpm@9.12.0",
+  "scripts": {
+    "icons": "node scripts/generate-icons.mjs",
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "tauri": "tauri"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.11.4"
+  }
+}

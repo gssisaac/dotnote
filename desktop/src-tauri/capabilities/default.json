@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Local setup page only. The user's Dotnote deployment is a remote origin and is not granted IPC.",
+  "windows": ["main"],
+  "permissions": ["core:default", "allow-get-setup-state", "allow-connect-deployment"]
+}

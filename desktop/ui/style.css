@@ -1,0 +1,114 @@
+:root {
+  --bg: #191919;
+  --fg: #f7f8fa;
+  --muted: #a3a3a3;
+  --line: #2e2e2e;
+  --field: #111111;
+  --accent: #f2a93b;
+  --danger: #f0a0a0;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font: 15px/1.5 "Segoe UI", system-ui, sans-serif;
+  display: grid;
+  place-items: center;
+  padding: 32px 20px;
+}
+
+main {
+  width: min(440px, 100%);
+}
+
+img {
+  display: block;
+  border-radius: 16px;
+}
+
+h1 {
+  margin: 16px 0 6px;
+  font-size: 28px;
+  font-weight: 650;
+}
+
+.lead,
+.hint,
+.status {
+  color: var(--muted);
+}
+
+.lead {
+  margin: 0 0 24px;
+}
+
+form {
+  display: grid;
+  gap: 8px;
+}
+
+label {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+input {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--field);
+  color: var(--fg);
+  padding: 12px 14px;
+  font: inherit;
+}
+
+input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+button {
+  margin-top: 8px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #191919;
+  font: inherit;
+  font-weight: 650;
+  padding: 11px 14px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.status {
+  min-height: 1.4em;
+  margin: 0;
+}
+
+.status.error {
+  color: var(--danger);
+}
+
+.hint {
+  margin: 22px 0 0;
+  font-size: 13px;
+}
+
+a {
+  color: var(--fg);
+}

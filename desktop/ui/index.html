@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dotnote</title>
+    <link rel="icon" href="icon.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <img src="icon.png" width="72" height="72" alt="" />
+      <h1>Dotnote</h1>
+      <p class="lead">Open the Dotnote running in your Cloudflare account.</p>
+      <form id="form">
+        <label for="url">Dotnote URL</label>
+        <input
+          id="url"
+          name="url"
+          type="text"
+          inputmode="url"
+          autocomplete="url"
+          spellcheck="false"
+          placeholder="https://your-dotnote.example"
+        />
+        <p id="status" class="status" role="status"></p>
+        <button type="submit" id="connect">Open</button>
+      </form>
+      <p class="hint">
+        Use the Worker URL from your install, or
+        <a href="https://demo.dotnote.cloud" target="_blank" rel="noreferrer">try the demo</a>.
+        New here?
+        <a href="https://dotnote.cloud" target="_blank" rel="noreferrer">Install Dotnote</a>.
+      </p>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
