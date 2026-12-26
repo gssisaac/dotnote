@@ -11,3 +11,6 @@ dist-pages
 installer/public/release
 app/wrangler.jsonc
 installer/wrangler.jsonc
+desktop/node_modules
+desktop/src-tauri/target
+desktop/src-tauri/gen
